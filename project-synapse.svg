@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424 256" width="424" height="256" fill="none">
+  <defs>
+    <linearGradient id="spaceBase" x1="0" y1="0" x2="424" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080E1C"/>
+      <stop offset="100%" stop-color="#060A14"/>
+    </linearGradient>
+    <radialGradient id="orbGlow" cx="0.82" cy="0.85" r="0.6">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassSheen" x1="0" y1="0" x2="424" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="glassRim" x1="0" y1="0" x2="424" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+    <radialGradient id="synGlow" cx="0.5" cy="0.5" r="0.55">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#091122" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cardClip">
+      <rect x="1.5" y="1.5" width="421" height="253" rx="16"/>
+    </clipPath>
+    <clipPath id="thumbClip">
+      <rect x="14" y="14" width="396" height="114" rx="10"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .glow { animation: g 2.8s ease-in-out infinite; }
+    @keyframes g { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+  </style>
+
+  <!-- Dark Glassmorphic Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="1.5" y="1.5" width="421" height="253" fill="url(#spaceBase)"/>
+    <rect x="1.5" y="1.5" width="421" height="253" fill="url(#orbGlow)"/>
+    <rect x="1.5" y="1.5" width="421" height="253" fill="url(#glassSheen)"/>
+    <line x1="20" y1="2.5" x2="404" y2="2.5" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="1"/>
+  </g>
+  <rect x="1.5" y="1.5" width="421" height="253" rx="16" stroke="url(#glassRim)" stroke-width="1.4"/>
+
+  <!-- Glowing Graph Constellation Thumbnail -->
+  <g clip-path="url(#thumbClip)">
+    <rect x="14" y="14" width="396" height="114" fill="#081021"/>
+    <rect x="14" y="14" width="396" height="114" fill="url(#synGlow)"/>
+    <g stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2">
+      <line x1="78" y1="86" x2="146" y2="44"/>
+      <line x1="78" y1="86" x2="162" y2="96"/>
+      <line x1="146" y1="44" x2="220" y2="68"/>
+      <line x1="146" y1="44" x2="162" y2="96"/>
+      <line x1="162" y1="96" x2="220" y2="68"/>
+      <line x1="220" y1="68" x2="288" y2="40"/>
+      <line x1="220" y1="68" x2="294" y2="96"/>
+      <line x1="288" y1="40" x2="348" y2="72"/>
+      <line x1="294" y1="96" x2="348" y2="72"/>
+      <line x1="288" y1="40" x2="294" y2="96"/>
+    </g>
+    <circle cx="78" cy="86" r="4" fill="#38BDF8"/>
+    <circle cx="146" cy="44" r="5" fill="#7DD3FC" class="glow"/>
+    <circle cx="162" cy="96" r="4" fill="#38BDF8"/>
+    <circle cx="220" cy="68" r="6.5" fill="#E0F2FE" stroke="#38BDF8" stroke-width="2" class="glow"/>
+    <circle cx="288" cy="40" r="4.5" fill="#60A5FA"/>
+    <circle cx="294" cy="96" r="4.5" fill="#7DD3FC" class="glow"/>
+    <circle cx="348" cy="72" r="4" fill="#38BDF8"/>
+  </g>
+  <rect x="14" y="14" width="396" height="114" rx="10" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Card Body -->
+  <text x="18" y="158" class="sans" font-size="18" font-weight="700" fill="#F8FAFC">SYNAPSE</text>
+  <text x="108" y="157" class="mono" font-size="13" font-weight="700" fill="#38BDF8">&#8599;</text>
+
+  <text x="18" y="180" class="sans" font-size="12.5" fill="#94A3B8">Compile. Optimize. Prove.</text>
+  <text x="18" y="197" class="sans" font-size="12.5" fill="#94A3B8">High-performance graph &amp; algorithm engine</text>
+
+  <!-- Frosted Glass Pills -->
+  <g transform="translate(18, 214)">
+    <rect width="62" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="31" y="16" class="mono" font-size="10.5" font-weight="600" fill="#93C5FD" text-anchor="middle">Graphs</text>
+
+    <rect x="70" width="88" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="114" y="16" class="mono" font-size="10.5" font-weight="600" fill="#93C5FD" text-anchor="middle">Algorithms</text>
+
+    <rect x="166" width="46" height="24" rx="7" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <text x="189" y="16" class="mono" font-size="10.5" font-weight="600" fill="#93C5FD" text-anchor="middle">C++</text>
+  </g>
+</svg>
