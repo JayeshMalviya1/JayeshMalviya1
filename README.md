@@ -1,103 +1,99 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:00C6A7&height=220&section=header&text=Jayesh%20Malviya&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20JavaScript%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
-
-<a href="https://www.linkedin.com/in/jayesh-malviya-a2772425b/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:jayeshmalviya@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://twitter.com/jayeshmalviya1">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-<a href="https://medium.com/@jayeshmalviya">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
-</a>
-<a href="https://jayesh-web.herokuapp.com/">
-  <img src="https://img.shields.io/badge/Portfolio-00C6A7?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<!-- Dark Cosmic Hero Banner -->
+<img src="./assets/hero-banner.png" width="100%" alt="Jayesh Malviya — AI Engineer | Full-Stack Developer | Problem Solver" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Building+a+chatbot-as-a-service+SaaS+platform+%F0%9F%9A%80;Building+a+real-time+voice+AI+agent+%F0%9F%8E%99%EF%B8%8F;Always+exploring+new+JavaScript+frameworks;Open+to+collaborations+%26+open-source+work&font=Fira+Code&center=true&width=650&height=45&duration=3000&pause=1000&color=00C6A7&vCenter=true&size=22"/>
+<!-- Dark Glass Info & Connect Pills -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Indore%2C%20India-0D1526?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Indore, India" />
+  <a href="https://jayesh.northh.space"><img src="https://img.shields.io/badge/jayesh.northh.space-0D1526?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Website" /></a>
+  <a href="mailto:jayesh.malviya1@gmail.com"><img src="https://img.shields.io/badge/Email-0D1526?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/jayesh-malviya-a2772425b/"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/jayeshmalviya1"><img src="https://img.shields.io/badge/X-0D1526?style=for-the-badge&logo=x&logoColor=E2E8F0" alt="X" /></a>
+  <a href="https://medium.com/@jayeshmalviya"><img src="https://img.shields.io/badge/Medium-0D1526?style=for-the-badge&logo=medium&logoColor=E2E8F0" alt="Medium" /></a>
+</p>
 
 </div>
 
-<br/>
+---
 
-## 🧑‍💻 About Me
-
-I'm a full-stack developer who builds scalable, high-performance web apps with JavaScript at the core. Right now I'm heads-down on two personal builds:
-
-| 🚀 In Progress | Description |
-|---|---|
-| **Chatbot SaaS Platform** | A self-serve platform letting anyone build & deploy their own chatbots — currently shipping the MVP |
-| **Personal Voice AI Agent** | Cloned-voice TTS + a real-time conversational agent you can actually talk to, inspired by ElevenLabs |
-
-- 👯 Looking to collaborate on open-source projects and interesting app ideas
-- 💬 Ask me about JavaScript, React, Node.js, or AI tooling
-- ⚡ Fun fact: when I'm not coding, I'm reading tech articles or playing the guitar
-
-<br/>
-
-## 🛠️ Tech Stack
-
+<!-- Dark Frosted Glass Tech Stack Card -->
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,react,nodejs,mongodb,html,css,git,github&theme=dark" />
-
+  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack — Java, Python, TypeScript, React, Node.js, FastAPI, Docker, PostgreSQL, Redis, Kubernetes" />
 </div>
 
-<br/>
+---
 
-## 📊 GitHub Stats
+### Featured Projects
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=JayeshMalviya1&count_private=true&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JayeshMalviya1&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="30%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=JayeshMalviya1&theme=radical&hide_border=true&background=0D1117" width="70%"/>
-
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/JayeshMalviya1?tab=repositories">
+          <img src="./assets/project-jagoo.svg" width="100%" alt="Jagoo — AI Document Intelligence Chatbot" />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/JayeshMalviya1?tab=repositories">
+          <img src="./assets/project-forgeos.svg" width="100%" alt="ForgeOS — AI Software Factory" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <a href="https://github.com/JayeshMalviya1?tab=repositories">
+          <img src="./assets/project-synapse.svg" width="100%" alt="SYNAPSE — Compile. Optimize. Prove." />
+        </a>
+      </td>
+      <td align="center" width="50%">
+        <a href="https://github.com/JayeshMalviya1?tab=repositories">
+          <img src="./assets/project-linksync.svg" width="100%" alt="LinkSync — Cross-Platform Clipboard Sync App" />
+        </a>
+      </td>
+    </tr>
+  </table>
+  <p align="right">
+    <a href="https://github.com/JayeshMalviya1?tab=repositories"><b>View all repositories &rarr;</b></a>
+  </p>
 </div>
 
+---
+
+### About Me
+
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <p>
+        Passionate software engineer focused on building scalable full-stack web applications, intelligent backend systems, and high-performance developer tools.
+      </p>
+      <ul>
+        <li><b>Focus Areas:</b> System Design · DSA · Kubernetes · Distributed Backends</li>
+        <li><b>Core Engineering:</b> End-to-end web architecture, APIs, databases, and applied AI systems</li>
+        <li><b>Open To:</b> Exciting engineering opportunities &amp; open-source collaborations</li>
+      </ul>
+    </td>
+    <td width="40%" valign="top">
+      <p><b>Quick Links</b></p>
+      <p>
+        Always happy to talk architecture, backend engineering, or collaborate on open-source projects.
+      </p>
+      <p>
+        <a href="https://jayesh.northh.space"><img src="https://img.shields.io/badge/Portfolio-0D1526?style=flat-square&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>
+        <a href="https://www.linkedin.com/in/jayesh-malviya-a2772425b/"><img src="https://img.shields.io/badge/LinkedIn-0D1526?style=flat-square&logo=linkedin&logoColor=60A5FA" alt="LinkedIn" /></a>
+        <a href="https://github.com/JayeshMalviya1"><img src="https://img.shields.io/badge/GitHub-0D1526?style=flat-square&logo=github&logoColor=E2E8F0" alt="GitHub" /></a>
+        <a href="mailto:jayesh.malviya1@gmail.com"><img src="https://img.shields.io/badge/Email-0D1526?style=flat-square&logo=gmail&logoColor=F87171" alt="Email" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 <br/>
 
-## 🌟 Featured Projects
-
+<!-- Dark Glass Cosmic Quote Footer -->
 <div align="center">
-
-<a href="https://github.com/JayeshMalviya1/Java-Script">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JayeshMalviya1&repo=Java-Script&theme=radical&hide_border=true&bg_color=0D1117" width="45%"/>
-</a>
-<a href="https://github.com/JayeshMalviya1/JayeshMalviya1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JayeshMalviya1&repo=JayeshMalviya1&theme=radical&hide_border=true&bg_color=0D1117" width="45%"/>
-</a>
-
-</div>
-
-<div align="center">
-<img src="https://github.com/JayeshMalviya1/Java-Script/raw/master/demo.gif" width="70%"/>
-</div>
-
-<br/>
-
-## 🤝 Open Source
-
-I haven't landed a public-repo contribution yet, but I'm actively looking for a project to jump into. If you're building something interesting, reach out — I'd love to help.
-
-<br/>
-
-<div align="center">
-
-### 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/-Jayesh_Malviya-0077B5?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/jayesh-malviya-a2772425b/)
-[![Gmail](https://img.shields.io/badge/-jayeshmalviya%40gmail.com-D14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:jayeshmalviya@gmail.com)
-[![Twitter](https://img.shields.io/badge/-@jayeshmalviya1-1DA1F2?style=flat-square&logo=Twitter&logoColor=white)](https://twitter.com/jayeshmalviya1)
-[![Medium](https://img.shields.io/badge/-@jayeshmalviya-12100E?style=flat-square&logo=Medium&logoColor=white)](https://medium.com/@jayeshmalviya)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6A7,100:0077B5&height=100&section=footer" width="100%"/>
-
+  <img src="./assets/cosmic-footer.svg" width="100%" alt="Code today, a better tomorrow. — Jayesh Malviya" />
 </div>
