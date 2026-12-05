@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Dark Cosmic Hero Banner -->
-<img src="./assets/hero-banner.png" width="100%" alt="Jayesh Malviya — AI Engineer | Full-Stack Developer | Problem Solver" />
+<img src="./hero-banner.png" width="100%" alt="Jayesh Malviya — AI Engineer | Full-Stack Developer | Problem Solver" />
 
 <br/>
 
@@ -21,7 +21,7 @@
 
 <!-- Dark Frosted Glass Tech Stack Card -->
 <div align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack — Java, Python, TypeScript, React, Node.js, FastAPI, Docker, PostgreSQL, Redis, Kubernetes" />
+  <img src="./tech-stack.svg" width="100%" alt="Tech Stack — Java, Python, TypeScript, React, Node.js, FastAPI, Docker, PostgreSQL, Redis, Kubernetes" />
 </div>
 
 ---
@@ -33,24 +33,24 @@
     <tr>
       <td align="center" width="50%">
         <a href="https://github.com/JayeshMalviya1?tab=repositories">
-          <img src="./assets/project-jagoo.svg" width="100%" alt="Jagoo — AI Document Intelligence Chatbot" />
+          <img src="./project-jagoo.svg" width="100%" alt="Jagoo — AI Document Intelligence Chatbot" />
         </a>
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/JayeshMalviya1?tab=repositories">
-          <img src="./assets/project-forgeos.svg" width="100%" alt="ForgeOS — AI Software Factory" />
+          <img src="./project-forgeos.svg" width="100%" alt="ForgeOS — AI Software Factory" />
         </a>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
         <a href="https://github.com/JayeshMalviya1?tab=repositories">
-          <img src="./assets/project-synapse.svg" width="100%" alt="SYNAPSE — Compile. Optimize. Prove." />
+          <img src="./project-synapse.svg" width="100%" alt="SYNAPSE — Compile. Optimize. Prove." />
         </a>
       </td>
       <td align="center" width="50%">
         <a href="https://github.com/JayeshMalviya1?tab=repositories">
-          <img src="./assets/project-linksync.svg" width="100%" alt="LinkSync — Cross-Platform Clipboard Sync App" />
+          <img src="./project-linksync.svg" width="100%" alt="LinkSync — Cross-Platform Clipboard Sync App" />
         </a>
       </td>
     </tr>
@@ -95,5 +95,5 @@
 
 <!-- Dark Glass Cosmic Quote Footer -->
 <div align="center">
-  <img src="./assets/cosmic-footer.svg" width="100%" alt="Code today, a better tomorrow. — Jayesh Malviya" />
+  <img src="./cosmic-footer.svg" width="100%" alt="Code today, a better tomorrow. — Jayesh Malviya" />
 </div>
